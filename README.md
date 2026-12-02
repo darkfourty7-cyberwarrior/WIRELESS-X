@@ -1,4 +1,4 @@
-💀 WIRELESS X — HACKER 47
+🛜 WIRELESS X — HACKER 47 ☠️
 
 <p align="center">
   <img src="https://i.ibb.co/4Z8DKp7H/IMG-20261202-WA5198.jpg" alt="WIRELESS X — HACKER 47" width="600">
@@ -31,11 +31,15 @@ Some features may be restricted by Android or the device manufacturer.
 
 Open Termux and run:
 
-pkg install git -y
-git clone https://github.com/darkfourty7-cyberwarrior/WIRELESS-X.git
-cd WIRELESS-X/wireless_x.dist
-chmod +x wireless_x.bin
-./wireless_x.bin
+⭐️ pkg install git -y
+
+⭐️ git clone https://github.com/darkfourty7-cyberwarrior/WIRELESS-X.git
+
+⭐️ cd WIRELESS-X/wireless_x.dist
+
+⭐️ chmod +x wireless_x.bin
+
+⭐️ ./wireless_x.bin
 
 Keep all files and subfolders inside "wireless_x.dist" together.
 
